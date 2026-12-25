@@ -35,3 +35,5 @@ The project use Excel,MySQL,Power BI,and Python to transform raw sales data to m
 - `Global_Ecommerce_Sales_Analysis.pbix` – Power BI dashboard
 - `Global_Ecommerce_Sales_Analysis.ipynb` – Python analysis and visualizations
 - `Global_Ecommerce_Sales_Analysis_Documentation.docx` – Complete project documentation
+## Power BI Dashboard
+![Dashboard Overview](dashboard_overview.png)
